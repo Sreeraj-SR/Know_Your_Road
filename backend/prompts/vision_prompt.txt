@@ -1,0 +1,18 @@
+Analyze the provided road image based strictly on what is visually observable. Do not invent information.
+Identify the following aspects:
+1. road_type: Choose the most likely from (Village Road, Panchayat Road, Urban Road, State Highway, National Highway, Expressway).
+2. confidence: Estimate your confidence score from 0 to 100 as an integer.
+3. environment: Choose from (Rural, Urban, Residential, School Zone, Market Area, Industrial Area, Highway Environment).
+4. road_characteristics: List visible features such as number of lanes, road width, divider presence, median presence, shoulder visibility, lane markings, surface quality.
+5. road_features: List visible objects like traffic signs, zebra crossings, curves, junctions, signals, speed breakers, service roads.
+6. hazards: List visible hazards like pedestrian activity, animal activity, congestion, blind curves, poor visibility, damaged road surface, uncontrolled intersections.
+
+Respond ONLY with a valid JSON object matching exactly this structure, with no markdown block formatting:
+{
+  "road_type": "string",
+  "confidence": 0,
+  "environment": "string",
+  "road_characteristics": ["string"],
+  "road_features": ["string"],
+  "hazards": ["string"]
+}

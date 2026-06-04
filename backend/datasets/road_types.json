@@ -1,0 +1,38 @@
+[
+  {
+    "id": "village_road",
+    "name": "Village Road",
+    "description": "Narrow roads in rural areas, often unpaved or single lane.",
+    "default_speed_limit": 20
+  },
+  {
+    "id": "panchayat_road",
+    "name": "Panchayat Road",
+    "description": "Local roads connecting villages, usually paved but narrow.",
+    "default_speed_limit": 30
+  },
+  {
+    "id": "urban_road",
+    "name": "Urban Road",
+    "description": "City streets with moderate to high traffic, often with pedestrian activity.",
+    "default_speed_limit": 40
+  },
+  {
+    "id": "state_highway",
+    "name": "State Highway",
+    "description": "Major roads connecting cities within a state, typically two or more lanes.",
+    "default_speed_limit": 80
+  },
+  {
+    "id": "national_highway",
+    "name": "National Highway",
+    "description": "Major arterial roads connecting states, typically multi-lane with medians.",
+    "default_speed_limit": 100
+  },
+  {
+    "id": "expressway",
+    "name": "Expressway",
+    "description": "High-speed, controlled-access highways with multiple lanes.",
+    "default_speed_limit": 120
+  }
+]

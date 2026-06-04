@@ -1,0 +1,32 @@
+[
+  {
+    "id": "speed_limit",
+    "name": "Speed Limit Sign",
+    "type": "mandatory"
+  },
+  {
+    "id": "stop_sign",
+    "name": "Stop Sign",
+    "type": "mandatory"
+  },
+  {
+    "id": "pedestrian_crossing",
+    "name": "Pedestrian Crossing Sign",
+    "type": "warning"
+  },
+  {
+    "id": "school_zone",
+    "name": "School Zone Sign",
+    "type": "warning"
+  },
+  {
+    "id": "no_parking",
+    "name": "No Parking Sign",
+    "type": "mandatory"
+  },
+  {
+    "id": "no_overtaking",
+    "name": "No Overtaking Sign",
+    "type": "mandatory"
+  }
+]

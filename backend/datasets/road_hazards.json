@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pedestrian_activity",
+    "name": "Pedestrian Activity",
+    "risk_level": "medium",
+    "description": "People walking on or near the roadway."
+  },
+  {
+    "id": "animal_activity",
+    "name": "Animal Activity",
+    "risk_level": "medium",
+    "description": "Stray or domestic animals on the road."
+  },
+  {
+    "id": "congestion",
+    "name": "Congestion",
+    "risk_level": "low",
+    "description": "Heavy traffic leading to slow movement."
+  },
+  {
+    "id": "blind_curve",
+    "name": "Blind Curve",
+    "risk_level": "high",
+    "description": "Sharp turns with limited visibility."
+  },
+  {
+    "id": "poor_visibility",
+    "name": "Poor Visibility",
+    "risk_level": "high",
+    "description": "Fog, heavy rain, or darkness limiting vision."
+  },
+  {
+    "id": "damaged_surface",
+    "name": "Damaged Road Surface",
+    "risk_level": "medium",
+    "description": "Potholes, broken asphalt, or uneven surfaces."
+  },
+  {
+    "id": "uncontrolled_intersection",
+    "name": "Uncontrolled Intersection",
+    "risk_level": "high",
+    "description": "Junctions without signals or signs."
+  }
+]

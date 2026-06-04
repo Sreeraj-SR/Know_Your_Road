@@ -1,0 +1,56 @@
+[
+  {
+    "id": "rule_1",
+    "condition": { "road_type": "expressway" },
+    "rule": "Maintain lane discipline.",
+    "recommendation": "Avoid sudden lane changes as vehicles are moving at high speeds."
+  },
+  {
+    "id": "rule_2",
+    "condition": { "road_type": "expressway" },
+    "rule": "Two-wheelers are often not permitted.",
+    "recommendation": "Check signage before entering with a two-wheeler."
+  },
+  {
+    "id": "rule_3",
+    "condition": { "environment": "school_zone" },
+    "rule": "Reduce speed strictly.",
+    "recommendation": "Be prepared for children crossing unexpectedly."
+  },
+  {
+    "id": "rule_4",
+    "condition": { "environment": "residential" },
+    "rule": "Watch for pedestrians and parked cars.",
+    "recommendation": "Drive slowly and be ready to stop."
+  },
+  {
+    "id": "rule_5",
+    "condition": { "hazard": "pedestrian_activity" },
+    "rule": "Yield to pedestrians.",
+    "recommendation": "Slow down and be prepared to stop if people are near the road."
+  },
+  {
+    "id": "rule_6",
+    "condition": { "hazard": "animal_activity" },
+    "rule": "Do not honk aggressively at animals.",
+    "recommendation": "Reduce speed and wait for animals to clear the path safely."
+  },
+  {
+    "id": "rule_7",
+    "condition": { "road_type": "village_road" },
+    "rule": "Drive at very slow speeds.",
+    "recommendation": "Expect unpaved surfaces and limited visibility."
+  },
+  {
+    "id": "rule_8",
+    "condition": { "hazard": "blind_curve" },
+    "rule": "Do not overtake on curves.",
+    "recommendation": "Sound horn if necessary and stick to your lane."
+  },
+  {
+    "id": "rule_9",
+    "condition": { "hazard": "damaged_surface" },
+    "rule": "Reduce speed to avoid vehicle damage.",
+    "recommendation": "Navigate potholes carefully without swerving suddenly."
+  }
+]
